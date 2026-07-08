@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f5f2;
+}
+
+header{
+    background:#000;
+    color:#d4af37;
+    text-align:center;
+    padding:30px;
+}
+
+.banner{
+    text-align:center;
+    padding:60px;
+    background:#d4af37;
+    color:#000;
+}
+
+.banner a{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#000;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.sobre{
+    padding:50px;
+    text-align:center;
+}
+
+.servicos{
+    padding:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.galeria{
+    padding:50px;
+    text-align:center;
+}
+
+.imagens{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.imagens img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.imagens img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    background:#000;
+    color:#d4af37;
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+}
